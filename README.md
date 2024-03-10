@@ -25,7 +25,6 @@ const aboutMe = {
       },
       backEnd: {
          java: ["Vanilla"],
-         js: ["Node", "Express"],
          php: ["Vanilla", "Symfony"],
          misc: ["Bash", "PowerShell", "git"]
       },
