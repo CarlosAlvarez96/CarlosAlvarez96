@@ -48,8 +48,9 @@ const aboutMe = {
 
 <img src="https://raw.githubusercontent.com/TanZng/TanZng/master/assets/bonefire.gif" width="200"/>
 
-Check my Current Project: <a href="https://github.com/CarlosAlvarez96/wonderNotes">App notas</a>
-
+Check my Current Projects:
+<a href="https://github.com/CarlosAlvarez96/wonderNotes">WonderNotes</a>
+<a href="https://github.com/CarlosAlvarez96/Questions-generator">Questions-generator</a>
 </samp>
 </details>
     
