@@ -1,57 +1,7 @@
-<img src="https://raw.githubusercontent.com/TanZng/TanZng/master/assets/hollor_knight3.gif" align="right" width="170"/>
+### Carlos Álvarez
 
-### Hi there 👋 
+Salesforce Developer at Omega CRM Consulting. In my spare time I build things with JavaScript and Rust.
 
-### This is Carlos Álvarez!
+**[Vitral](https://github.com/CarlosAlvarez96/vitral)**: a glass dock for Windows 11, written in native Rust.
 
-[![Github](https://img.shields.io/badge/-Github-000?style=flat&logo=Github&logoColor=white)](https://github.com/CarlosAlvarez96)
-[![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-%C3%A1lvarez-mart%C3%ADn-669b00198/)
-[![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:calvarezmartin96@gmail.com)
-
-
-
-
-I am currently finishing my software develompent advanced specific vocational training at the IES HLANZ of Granada!  
-
-
-```javascript
-const aboutMe = {
-   pronouns: "he" | "him",
-   code: [Javascript, Java, PHP, HTML, CSS],
-   technologies: {
-      frontEnd: {
-         js: ["React"],
-         css: ["Bootstrap", "tailwind", "SASS"]
-      },
-      backEnd: {
-         java: ["Vanilla"],
-         php: ["Vanilla", "Symfony"],
-         misc: ["Bash", "PowerShell", "git"]
-      },
-      databases: ["MySQL", "MariaDB"]
-   },
-   languajes: {
-      ES: "Spanish (Native)",
-      EN: "English (B2 Cambridge Certificate)"
-   },
-   currentOccupation: ["last year student, open for job opportunities"],
-   hobbies: ["Soulslike games", "sports", "manga", "hardware"],
-   nextSteps: ["keep coding", "Get C1 certificate of English"]
-};
-```
-
-<details align="center">
-
-<summary> <b> <samp> Light bonfire </samp></b></summary>
-<samp>
- <b><h2 style="color: #fc6203">B O N F I R E &nbsp; L I T !</h2> </b>
-
-<img src="https://raw.githubusercontent.com/TanZng/TanZng/master/assets/bonefire.gif" width="200"/>
-
-Check my Current Projects:
-<a href="https://github.com/CarlosAlvarez96/wonderNotes">WonderNotes</a>
-<a href="https://github.com/CarlosAlvarez96/Questions-generator">Questions-generator</a>
-</samp>
-</details>
-    
-
+[LinkedIn](https://www.linkedin.com/in/carlosalvarezmartin96/) · [Email](mailto:calvarezmartin96@gmail.com)
